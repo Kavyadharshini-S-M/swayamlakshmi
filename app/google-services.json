@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "743011659459",
+    "project_id": "swayamlakshmi-92614",
+    "storage_bucket": "swayamlakshmi-92614.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:743011659459:android:437d625bcfe6b3ba437c76",
+        "android_client_info": {
+          "package_name": "com.example.swayamlakshmi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVEHwIL8k9h9-UGLF4Mgo11z8u81ISXeg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
